@@ -1,0 +1,19 @@
+services:
+  postgresdb:
+    image: postgres:15
+    restart: unless-stopped
+    container_name: chaiform_db_container
+
+    environment:
+      POSTGRES_USER: chaiform_user
+      POSTGRES_PASSWORD: chaiform_password
+      POSTGRES_DB: chaiform_dev_db
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+volumes:
+  pg_data:

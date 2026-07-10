@@ -1,0 +1,141 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  /* Dynamic Background Surfaces */
+  --color-chai-canvas: var(--chai-canvas);
+  --color-chai-surface: var(--chai-surface);
+  --color-chai-input: var(--chai-input);
+  --color-chai-subtle: var(--chai-subtle);
+
+  /* Typography Scale */
+  --color-chai-primary: var(--chai-primary);
+  --color-chai-secondary: var(--chai-secondary);
+  --color-chai-muted: var(--chai-muted);
+
+  /* Focal Accents */
+  --color-chai-amber: var(--chai-amber);
+  --color-chai-amber-hover: var(--chai-amber-hover);
+  --color-chai-amber-tint: var(--chai-amber-tint);
+
+  /* Structural Rules */
+  --color-chai-border: var(--chai-border);
+  --color-chai-border-active: var(--chai-border-active);
+
+  /* Shadow & Radii Overrides */
+  --shadow-porcelain-sm:
+    0 2px 8px -2px rgba(43, 39, 36, 0.02), 0 1px 2px -1px rgba(43, 39, 36, 0.01);
+  --shadow-porcelain-md:
+    0 12px 30px -4px rgba(43, 39, 36, 0.04), 0 4px 12px -2px rgba(43, 39, 36, 0.02);
+  --shadow-porcelain-lg:
+    0 30px 70px -10px rgba(43, 39, 36, 0.1), 0 10px 30px -5px rgba(43, 39, 36, 0.04);
+  /* ===================================================================== */
+  /* ✅ Status Colors */
+  --color-status-success-bg: var(--status-success-bg);
+  --color-status-success-text: var(--status-success-text);
+  --color-status-error-bg: var(--status-error-bg);
+  --color-status-error-text: var(--status-error-text);
+
+  /* ✅ Typography Scale */
+  --fs-display: 3rem;
+  --lh-display: 1.15;
+  --ls-display: -0.035em;
+
+  --fs-h1: 2.25rem;
+  --lh-h1: 1.2;
+  --ls-h1: -0.025em;
+
+  --fs-h2: 1.5rem;
+  --lh-h2: 1.3;
+  --ls-h2: -0.015em;
+
+  --fs-h3: 1.25rem;
+  --lh-h3: 1.35;
+  --ls-h3: 0em;
+
+  --fs-body: 0.875rem;
+  --lh-body: 1.5;
+  --ls-body: 0.01em;
+
+  --fs-control: 0.875rem;
+  --lh-control: 1;
+  --ls-control: 0em;
+
+  --fs-caption: 0.75rem;
+  --lh-caption: 1.4;
+  --ls-caption: 0.015em;
+
+  --fs-code: 0.8125rem;
+  --lh-code: 1.6;
+  --ls-code: 0em;
+
+  /* ✅ Spacing Scale */
+  --space-xs: 0.25rem; /* 4px */
+  --space-sm: 0.5rem; /* 8px */
+  --space-md: 1rem; /* 16px */
+  --space-lg: 1.5rem; /* 24px */
+  --space-xl: 2rem; /* 32px */
+  --space-2xl: 3rem; /* 48px */
+
+  /* ✅ Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+
+  /* ✅ Shadows (add chai-xl variants) */
+  --shadow-chai-xl:
+    0 20px 25px -5px rgba(43, 39, 36, 0.05), 0 10px 10px -5px rgba(43, 39, 36, 0.02);
+
+  --shadow-chai-xl-dark: 0 24px 38px -4px rgba(0, 0, 0, 0.45), 0 12px 16px -4px rgba(0, 0, 0, 0.25);
+
+  /* ✅ Transitions */
+  --transition-chai-properties:
+    color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow,
+    transform, filter, backdrop-filter;
+  --transition-chai-timing: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-chai-duration: 200ms;
+}
+
+:root {
+  /* Light Mode Token Values */
+  --chai-canvas: #f9f6f0;
+  --chai-surface: #ffffff;
+  --chai-input: #f3efe9;
+  --chai-subtle: #f0eae1;
+  --chai-primary: #2b2724;
+  --chai-secondary: #706961;
+  --chai-muted: #a39b92;
+  --chai-amber: #a76d5b;
+  --chai-amber-hover: #915b4c;
+  --chai-amber-tint: #ebdcd7;
+  --chai-border: #efeae2;
+  --chai-border-active: #e5dec9;
+}
+
+/* Tailwind v4 explicitly expects dark class mappings variant overrides like this */
+.dark,
+[data-theme="dark"] {
+  /* Dark Mode Roasted Espresso Token Values */
+  --chai-canvas: #141210;
+  --chai-surface: #1e1b18;
+  --chai-input: #26221f;
+  --chai-subtle: #1a1816;
+  --chai-primary: #f5f2eb;
+  --chai-secondary: #a8a299;
+  --chai-muted: #6e6860;
+  --chai-amber: #d4a373;
+  --chai-amber-hover: #e2b689;
+  --chai-amber-tint: #3a2a1c;
+  --chai-border: #2b2622;
+  --chai-border-active: #3b3530;
+}
+
+/* Custom Geometric Underlays */
+.pattern-bg-grid {
+  background-image:
+    linear-gradient(var(--chai-amber) 1px, transparent 1px),
+    linear-gradient(90deg, var(--chai-amber) 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.15;
+}
